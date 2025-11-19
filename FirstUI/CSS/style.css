@@ -1,0 +1,29 @@
+.btn{
+    display: inline-block;
+    color: white;
+    margin-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    background-color: #f63854;
+    border-radius: 64px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #f63854;
+}
+
+ .btn-empty {
+  color: #f63854;
+  background-color: transparent; 
+}
+
+.btn:hover {
+  transform: scale(1.2);
+}
+
+.btn-empty:hover{
+  color: white;
+  background-color: #f63854;
+}
+  
